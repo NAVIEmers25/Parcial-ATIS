@@ -1,0 +1,14 @@
+--- Reporte Generado el 2025-10-24 a las 22:09:49.006312400 ---
+--- Top 3 Aulas con más horas reservadas (Activas) ---
+1. Aula: F305 (Lab02) - Total Horas: 5.00
+1. Aula: F306 (Lab03) - Total Horas: 3.00
+
+--- Ocupación por Tipo de Aula (Horas Activas) ---
+- TEORICA: 8.00 horas
+- LABORATORIO: 0.00 horas
+- AUDITORIO: 0.00 horas
+
+--- Distribución por Tipo de Reserva (Activas) ---
+- Reservas de Clase: 2
+- Reservas de Práctica: 0
+- Reservas de Evento: 0
